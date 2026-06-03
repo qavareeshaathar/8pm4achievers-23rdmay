@@ -1,2 +1,2 @@
 studied how to make branches and commit our code in the branches code and then commit on main code..
- 
+ studied git, github thoroughly
